@@ -17,9 +17,11 @@ the load on and unlatches it. The circuit is simulated in Proteus.
 - BC547 NPN transistor (Q1)
 - BC337 NPN transistor (Q2)
 - Push button
-- Green LED (D1) with 280 ohm resistor (R6) as the load
 - Resistors: R1 10k, R2 100k, R3 1k, R4 100k, R5 100k
 - Capacitors: C1 2.2 uF, C2 1 uF
+- Load, either:
+  - LED (D1) with current limiting resistor (R6)
+  - Relay with a flyback diode across the coil, for real loads
 
 ## Software
 - Proteus 8.10
@@ -42,10 +44,8 @@ at power-up.
 
 ## Driving Real Loads
 An LED is used as the load for testing. To drive a real load, a relay can be
-used instead. A diode must be connected across the relay coil to absorb the
-back EMF when the coil switches off, otherwise the spike can damage the
-transistor. The diode goes in reverse across the coil, with its cathode on
-the positive side.
+used instead. A flyback diode must be connected across the relay coil to absorb the
+back EMF when the coil switches off
 
 The load is wired to the normally open (NO) terminal. At first power-up, Q2
 can turn on before Q1 and switch the load on instantly, which is not safe.
@@ -59,9 +59,6 @@ The delay capacitor C2 prevents this, so the load stays off at power-up.
 <img width="614" height="492" alt="image" src="https://github.com/user-attachments/assets/6cff59c2-5e17-4eee-9800-bae286950e6e" />
 <img width="808" height="496" alt="image" src="https://github.com/user-attachments/assets/0c58fff3-b9b9-4991-8271-eeee0647ba9c" />
 
-
-**Note:** The circuit idea comes from a video; the Proteus simulation and the
-change above are the author's own work.
 
 ## Project Status
 - [x] Proteus simulation
