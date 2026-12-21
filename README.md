@@ -10,6 +10,7 @@ the load on and unlatches it. The circuit is simulated in Proteus.
 
 ## Possible Uses
 - Push-button on/off switching for low-power DC loads
+- Switching medium loads through a relay, within its contact rating
 - Replacing a toggle switch with a push button
 
 ## Components
