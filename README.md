@@ -63,7 +63,7 @@ The delay capacitor C2 prevents this, so the load stays off at power-up.
 </p>
 
 ## Repository Contents
--Latch_Circuit.pdsprj - Proteus project file
+- `Electronic_Latch.pdsprj` - Proteus project file
 
 ## Project Status
 - [x] Proteus simulation
