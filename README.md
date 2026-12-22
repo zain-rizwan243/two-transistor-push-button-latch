@@ -52,7 +52,8 @@ can turn on before Q1 and switch the load on instantly, which is not safe.
 The delay capacitor C2 prevents this, so the load stays off at power-up.
 
 ## Reference Circuit Diagram
-<img width="937" height="861" alt="Electronic Latch Ref Diagram" src="https://github.com/user-attachments/assets/b77e8244-0f87-41a0-9fbc-49765e06f32c" />
+<p align ="center">
+<img width="50% alt="Electronic Latch Ref Diagram" src="https://github.com/user-attachments/assets/b77e8244-0f87-41a0-9fbc-49765e06f32c" /></p>
 
 
 ## Simulation Screenshots
