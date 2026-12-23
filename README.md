@@ -62,8 +62,14 @@ The delay capacitor C2 prevents this, so the load stays off at power-up.
 <img width="67%" alt="image" src="https://github.com/user-attachments/assets/0c58fff3-b9b9-4991-8271-eeee0647ba9c" />
 </p>
 
+## PCB Design
+A simple PCB designed for this circuit.
+- Board size: [width] mm x [height] mm
+- Single layer, using bottom copper only
+
 ## Repository Contents
 - `Electronic_Latch.pdsprj` - Proteus project file
+- `[Name].kicad_pro`, `[Name].kicad_sch`, `[Name].kicad_pcb` - KiCad 7.0 project
 
 ## Project Status
 - [x] Proteus simulation
