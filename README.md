@@ -64,8 +64,14 @@ The delay capacitor C2 prevents this, so the load stays off at power-up.
 
 ## PCB Design
 A simple PCB designed for this circuit.
-- Board size: [width] mm x [height] mm
+- Board size: 60.5 mm x 36.4 mm
 - Single layer, using bottom copper only
+
+<p align="center">
+<img width="70%"  alt="image" src="https://github.com/user-attachments/assets/98e35ca6-f1fd-432a-b68f-ed130f44d427"/>
+<img width="70%"  alt="image" src="https://github.com/user-attachments/assets/133501f5-7531-450a-a525-e35b4d2656a7" />
+</p>
+
 
 ## Repository Contents
 - `Electronic_Latch.pdsprj` - Proteus project file
