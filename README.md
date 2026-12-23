@@ -79,7 +79,7 @@ A simple PCB designed for this circuit.
 
 ## Project Status
 - [x] Proteus simulation
-- [ ] PCB design
+- [x] PCB design
 
 ## Author
 Zain Rizwan - Electrical Engineer<br>
