@@ -75,7 +75,7 @@ A simple PCB designed for this circuit.
 
 ## Repository Contents
 - `Electronic_Latch.pdsprj` - Proteus project file
-- `Electronic_Latch.kicad_pro`, `Electronic_Latch.kicad_sch`, `Electronic_Latch.kicad_pcb` - KiCad 7.0 project
+- `PCB Design/` - KiCad 7.0 project (project file, schematic and PCB layout)
 - `Electronic_Latch.pdf` - plot of the PCB layout
 
 ## Project Status
